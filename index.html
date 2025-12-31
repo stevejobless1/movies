@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Cinewave - Stream movies, shows, and anime powered by Videasy." />
+  <title>Cinewave | Stream Everything</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo-mark">CW</div>
+      <div>
+        <div class="brand-name">Cinewave</div>
+        <div class="brand-tag">Powered by Videasy</div>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a class="nav-link active" href="#hero">Home</a>
+      <a class="nav-link" href="#explore">Explore</a>
+      <a class="nav-link" href="#collections">Collections</a>
+      <a class="nav-link" href="#how-it-works">How it works</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="ghost-btn" id="open-search">Search</button>
+      <button class="primary-btn">Start Watching</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <div class="pill">New this week • Premium HD</div>
+        <h1>Stream blockbusters, episodic sagas, and anime — instantly.</h1>
+        <p>Clean UI, curated picks, and a seamless player powered by Videasy. No setup required — hit play and enjoy.</p>
+        <div class="hero-actions">
+          <button class="primary-btn" id="play-hero">Watch now</button>
+          <button class="ghost-btn" id="explore-cta">Explore catalog</button>
+        </div>
+        <div class="meta">
+          <span>Ultra-fast CDN</span>
+          <span>Responsive player</span>
+          <span>Tracks your progress</span>
+        </div>
+      </div>
+      <div class="hero-media">
+        <div class="glass-card">
+          <div class="progress-label">Continue • 62%</div>
+          <h3 id="hero-title">The First Slam Dunk</h3>
+          <p class="muted">Sports • Anime • 2023</p>
+          <div class="play-badge">Tap to play on Videasy</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid-section" id="explore">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Library</p>
+          <h2>Explore everything</h2>
+          <p class="muted">Browse by format, genre, or vibe. Instant playback uses Videasy embeds so it works on GitHub Pages too.</p>
+        </div>
+        <div class="filters">
+          <select id="filter-type">
+            <option value="all">All</option>
+            <option value="movie">Movies</option>
+            <option value="tv">TV</option>
+            <option value="anime">Anime</option>
+          </select>
+          <select id="filter-genre">
+            <option value="all">All genres</option>
+            <option value="Action">Action</option>
+            <option value="Adventure">Adventure</option>
+            <option value="Drama">Drama</option>
+            <option value="Comedy">Comedy</option>
+            <option value="Sci-Fi">Sci-Fi</option>
+            <option value="Fantasy">Fantasy</option>
+            <option value="Thriller">Thriller</option>
+            <option value="Horror">Horror</option>
+            <option value="Sports">Sports</option>
+          </select>
+          <div class="search">
+            <input id="search-input" placeholder="Search titles or tags" />
+          </div>
+        </div>
+      </div>
+      <div class="card-grid" id="card-grid"></div>
+    </section>
+
+    <section class="collection" id="collections">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Curated</p>
+          <h2>Featured rows</h2>
+          <p class="muted">Hand-picked lists to start your watchlist. Click any title to open the Videasy player overlay.</p>
+        </div>
+      </div>
+      <div class="collection-row" id="continue-row">
+        <div class="row-heading">
+          <div>
+            <p class="eyebrow">Personalized</p>
+            <h3>Continue watching</h3>
+          </div>
+          <button class="ghost-btn" id="clear-progress">Reset</button>
+        </div>
+        <div class="row-cards" id="continue-grid"></div>
+      </div>
+
+      <div class="collection-row">
+        <div class="row-heading">
+          <div>
+            <p class="eyebrow">Top Picks</p>
+            <h3>Popular Movies</h3>
+          </div>
+        </div>
+        <div class="row-cards" id="popular-grid"></div>
+      </div>
+    </section>
+
+    <section class="how" id="how-it-works">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Documentation</p>
+          <h2>Powered by Videasy embeds</h2>
+          <p class="muted">Drop-in iframes keep deployment simple and secure. Works anywhere HTML is served — including GitHub Pages.</p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <h4>Add the player</h4>
+          <p>Use the Videasy URL structure for movies, TV, and anime. We embed it in a responsive container.</p>
+          <code>&lt;iframe src="https://player.videasy.net/movie/299534" allowfullscreen&gt;&lt;/iframe&gt;</code>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <h4>Make it responsive</h4>
+          <p>Aspect-ratio wrapper keeps the player framed beautifully on any device.</p>
+          <code>&lt;div class="player-shell"&gt;...&lt;/div&gt;</code>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <h4>Enhance with params</h4>
+          <p>Add color, overlay, autoplay next, or episode selectors with simple query params.</p>
+          <code>?color=8B5CF6&overlay=true&episodeSelector=true</code>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <div class="brand-name">Cinewave</div>
+      <p class="muted">Built for a modern streaming feel using Videasy embeds. Ready for GitHub Pages.</p>
+    </div>
+    <div class="footer-links">
+      <a href="#hero">Home</a>
+      <a href="#explore">Explore</a>
+      <a href="#collections">Collections</a>
+      <a href="https://player.videasy.net/" target="_blank" rel="noreferrer">Videasy Docs</a>
+    </div>
+  </footer>
+
+  <div class="overlay" id="player-overlay" aria-hidden="true">
+    <div class="overlay-backdrop" id="overlay-backdrop"></div>
+    <div class="overlay-content" role="dialog" aria-modal="true" aria-label="Videasy player">
+      <button class="close-btn" id="close-overlay" aria-label="Close player">×</button>
+      <div class="player-shell">
+        <iframe id="videasy-frame" src="" allowfullscreen allow="encrypted-media"></iframe>
+      </div>
+      <div class="overlay-meta">
+        <div>
+          <p class="eyebrow" id="overlay-type">Movie</p>
+          <h3 id="overlay-title">Title</h3>
+          <p class="muted" id="overlay-tags"></p>
+        </div>
+        <div class="pill" id="overlay-rating">PG-13</div>
+      </div>
+      <div class="progress-output" id="messageArea">Waiting for player events…</div>
+    </div>
+  </div>
+
+  <div class="search-pop" id="search-pop">
+    <div class="search-pop-content">
+      <input id="search-pop-input" placeholder="Search the entire catalog" />
+      <div class="card-grid compact" id="search-results"></div>
+    </div>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
